@@ -1,0 +1,13 @@
+# Ignorar entorno virtual
+env/
+
+# Ignorar variables sensibles
+.env
+
+# Ignorar archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de base de datos local (si no quieres subir sqlite)
+*.sqlite3
